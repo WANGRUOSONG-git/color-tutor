@@ -1,0 +1,4 @@
+PyQt6>=6.4
+pillow>=9.0
+numpy>=1.21
+pyinstaller>=6.0
